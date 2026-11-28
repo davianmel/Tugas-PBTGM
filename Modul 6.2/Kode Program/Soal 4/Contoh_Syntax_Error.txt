@@ -1,0 +1,7 @@
+// Contoh SYNTAX ERROR (sengaja salah, jangan di-compile)
+public class ContohSyntaxError {
+    public static void main(String[] args) {
+        int angka = 10          // salah: lupa titik koma (;)
+        System.out.println("Angka: " + angka)   // salah: lupa titik koma (;)
+    }
+}

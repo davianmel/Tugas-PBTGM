@@ -1,0 +1,22 @@
+// Nama  : Muhammad Davian Melvin
+// Kelas : XI PPLG 1
+// Modul : 7.3 - Soal 1
+
+package vehicles;
+
+public class TestVehicle {
+    public static void main(String[] args) {
+        // static variable bisa diakses tanpa membuat object
+        System.out.println("Manufacturer: " + Vehicle.MAKE);
+        System.out.println("Number of vehicles manufactured: " + Vehicle.numVehicles);
+
+        // instance variable baru bisa diakses setelah object dibuat
+        Vehicle vehicle1 = new Vehicle("Vision");
+        System.out.println(vehicle1);   // memanggil toString()
+
+        Vehicle vehicle2 = new Vehicle("Edict");
+        System.out.println(vehicle2);
+
+        Vehicle.printTotal();
+    }
+}
